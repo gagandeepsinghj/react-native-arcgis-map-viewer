@@ -1,0 +1,14 @@
+node_modules
+dist
+ios/DerivedData
+example/ios/Pods
+example/ios/build
+.DS_Store
+*.xcworkspace
+*.xccheckout
+*.xcuserstate
+*.xcuserdatad
+coverage
+package-lock.json
+example/node_modules
+
